@@ -1,0 +1,37 @@
+# This object is an archive of the Recommended Unity gitignore template
+# https://github.com
+
+/[Ll]ibrary/
+/[text_]Temp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Cc]aptures/
+/[Mm]emoryCaptures/
+/Logs/
+/UserSettings/
+
+# Visual Studio cache y archivos de configuración local
+.vs/
+.vsconfig
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Rider, VS Code y otros editores
+.idea/
+.vscode/
+*.swp
+*~
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
